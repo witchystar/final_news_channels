@@ -13,10 +13,10 @@ const svg = d3.select("#chart")
 
 const tooltip = d3.select("#tooltip");
 
-[cite_start]// 3. Load Data [cite: 1]
+// 3. Load Data [cite: 1]
 d3.csv("youtube_channels.csv").then(data => {
     
-    [cite_start]// Parse strings to numbers [cite: 1]
+    // Parse strings to numbers [cite: 1]
     data.forEach(d => {
         d.video_count = +d.video_count;
         d.conflict_count = +d.conflict_count;
